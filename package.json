@@ -15,6 +15,6 @@
     "appId": "com.dynx.visualizer",
     "productName": "DYNX",
     "files": ["main.js", "index.html"],
-    "win": { "target": "portable" }
+    "win": { "target": "portable", "icon": "build/icon.ico" }
   }
 }
